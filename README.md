@@ -103,7 +103,7 @@
   <tr>
     <td align="center" width="50%" valign="top">
       <h3 align="center">🛡️ Phishing Website Classifier</h3>
-      <p align="center"><img src="https://img.shields.io/badge/Machine_learning-Phishing_benchmark-C7DCF2?style=for-the-badge&amp;labelColor=231F20" alt="Machine learning Phishing benchmark" /></p>
+      <p align="center"><img src="https://img.shields.io/badge/Machine_learning-Security-C7DCF2?style=for-the-badge&amp;labelColor=231F20" alt="Machine learning Security" /></p>
       <p align="center"><img src="https://skillicons.dev/icons?i=python,sklearn,fastapi,docker" height="36" alt="Python, scikit-learn, FastAPI, and Docker" /></p>
       <p align="center">A machine learning study of the historical UCI phishing benchmark: duplicate audit, grouped cross-validation, and a local FastAPI service in Docker.</p>
       <p align="center"><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code> <code>Docker</code></p>
