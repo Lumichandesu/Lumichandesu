@@ -94,28 +94,20 @@
     <td align="center" width="50%" valign="top">
       <h3 align="center">🎵 Lumi Discord Bot</h3>
       <p align="center"><img src="https://img.shields.io/badge/Community-Music_%2B_Lyrics-D6AF77?style=for-the-badge&amp;labelColor=231F20" alt="Community: Music + Lyrics" /></p>
-      <p align="center"><img src="https://skillicons.dev/icons?i=ts,bun,discord" height="36" alt="TypeScript, Bun, and Discord" /></p>
-      <p align="center">A Discord music bot with audio playback, queue management, and lyrics for your community.</p>
-      <p align="center"><code>TypeScript</code> <code>Bun</code> <code>Discord</code> <code>Audio</code></p>
+      <p align="center"><img src="https://skillicons.dev/icons?i=rust,discord" height="36" alt="Rust and Discord" /></p>
+      <p align="center">A self-hosted Discord music bot written in Rust, with audio playback, a queue, loop, seek, and lyrics for your community.</p>
+      <p align="center"><code>Rust</code> <code>Serenity</code> <code>Songbird</code> <code>Discord</code></p>
       <p align="center"><a href="https://github.com/Lumichandesu/lumi-discord-bot"><strong>Meet the bot →</strong></a></p>
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%" valign="top">
-      <h3 align="center">⚡ Elysia Fast Starter</h3>
-      <p align="center"><img src="https://img.shields.io/badge/Developer_tools-Backend_starter-C7DCF2?style=for-the-badge&amp;labelColor=231F20" alt="Developer tools Backend starter" /></p>
-      <p align="center"><img src="https://skillicons.dev/icons?i=bun,elysia,sqlite" height="36" alt="Bun, Elysia, and SQLite" /></p>
-      <p align="center">A Bun + Elysia backend starter with authentication, WebSockets, and Drizzle ORM. The public Community Edition uses SQLite.</p>
-      <p align="center"><code>Bun</code> <code>Elysia</code> <code>Drizzle</code> <code>SQLite</code></p>
-      <p align="center"><a href="https://github.com/Lumichandesu/elysia-fast-starter"><strong>Build from the starter →</strong></a></p>
-    </td>
-    <td align="center" width="50%" valign="top">
+    <td align="center" colspan="2" valign="top">
       <h3 align="center">✈️ SkyChauffeur</h3>
       <p align="center"><img src="https://img.shields.io/badge/Application-Fleet_management-C8E6D8?style=for-the-badge&amp;labelColor=231F20" alt="Application Fleet management" /></p>
       <p align="center"><img src="https://skillicons.dev/icons?i=dart,flutter,express,mysql" height="36" alt="Dart, Flutter, Express, and MySQL" /></p>
       <p align="center">An aircraft borrowing and fleet management app with request, approval, and return workflows.</p>
       <p align="center"><code>Dart</code> <code>Flutter</code> <code>Express</code> <code>MySQL</code></p>
-      <p align="center"><a href="https://github.com/Lumichandesu/plane_borrow"><strong>Explore the app →</strong></a></p>
+      <p align="center"><a href="https://github.com/Lumichandesu/Uni_PRJ_Group_plane_borrow"><strong>Explore the app →</strong></a></p>
     </td>
   </tr>
 </table>
@@ -148,13 +140,13 @@
 <h3 align="center">&#128187; Development &amp; IDEs</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vscode.png" width="48" height="48" alt="VS Code" title="VS Code" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/visual-studio.png" width="48" height="48" alt="Visual Studio" title="Visual Studio" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/android-studio.png" width="48" height="48" alt="Android Studio" title="Android Studio" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/cursor.png" width="48" height="48" alt="Cursor" title="Cursor" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/antigravity.png" width="48" height="48" alt="Antigravity" title="Antigravity" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/github-desktop.png" width="48" height="48" alt="GitHub Desktop" title="GitHub Desktop" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/docker.png" width="48" height="48" alt="Docker Desktop" title="Docker Desktop" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vscode.webp" width="48" height="48" alt="VS Code" title="VS Code" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/visual-studio.webp" width="48" height="48" alt="Visual Studio" title="Visual Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/android-studio.webp" width="48" height="48" alt="Android Studio" title="Android Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/cursor.webp" width="48" height="48" alt="Cursor" title="Cursor" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/antigravity.webp" width="48" height="48" alt="Antigravity" title="Antigravity" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/github-desktop.webp" width="48" height="48" alt="GitHub Desktop" title="GitHub Desktop" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/docker.webp" width="48" height="48" alt="Docker Desktop" title="Docker Desktop" />&nbsp;
   <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />&nbsp;
 </p>
 
@@ -163,12 +155,12 @@
 <h3 align="center">&#127760; Networking &amp; Systems</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/packet-tracer.png" width="48" height="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/gns3.png" width="48" height="48" alt="GNS3" title="GNS3" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/wireshark.png" width="48" height="48" alt="Wireshark" title="Wireshark" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vmware.png" width="48" height="48" alt="VMware Workstation" title="VMware Workstation" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/putty.png" width="48" height="48" alt="PuTTY" title="PuTTY" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/tera-term.png" width="48" height="48" alt="Tera Term" title="Tera Term" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/packet-tracer.webp" width="48" height="48" alt="Cisco Packet Tracer" title="Cisco Packet Tracer" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/gns3.webp" width="48" height="48" alt="GNS3" title="GNS3" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/wireshark.webp" width="48" height="48" alt="Wireshark" title="Wireshark" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vmware.webp" width="48" height="48" alt="VMware Workstation" title="VMware Workstation" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/putty.webp" width="48" height="48" alt="PuTTY" title="PuTTY" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/tera-term.webp" width="48" height="48" alt="Tera Term" title="Tera Term" />&nbsp;
   <img src="https://skillicons.dev/icons?i=powershell" width="48" height="48" alt="PowerShell" title="PowerShell" />&nbsp;
 </p>
 
@@ -177,10 +169,10 @@
 <h3 align="center">&#127912; Design &amp; Photography</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/photoshop.png" width="48" height="48" alt="Photoshop" title="Photoshop" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/illustrator.png" width="48" height="48" alt="Illustrator" title="Illustrator" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/lightroom.png" width="48" height="48" alt="Lightroom Classic" title="Lightroom Classic" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/nx-studio.png" width="48" height="48" alt="Nikon NX Studio" title="Nikon NX Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/photoshop.webp" width="48" height="48" alt="Photoshop" title="Photoshop" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/illustrator.webp" width="48" height="48" alt="Illustrator" title="Illustrator" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/lightroom.webp" width="48" height="48" alt="Lightroom Classic" title="Lightroom Classic" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/nx-studio.webp" width="48" height="48" alt="Nikon NX Studio" title="Nikon NX Studio" />&nbsp;
   <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma" />&nbsp;
 </p>
 
@@ -189,11 +181,11 @@
 <h3 align="center">&#127916; Video, Audio &amp; Motion</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/premiere-pro.png" width="48" height="48" alt="Premiere Pro" title="Premiere Pro" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/after-effects.png" width="48" height="48" alt="After Effects" title="After Effects" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/audition.png" width="48" height="48" alt="Audition" title="Audition" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/media-encoder.png" width="48" height="48" alt="Media Encoder" title="Media Encoder" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/obs-studio.png" width="48" height="48" alt="OBS Studio" title="OBS Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/premiere-pro.webp" width="48" height="48" alt="Premiere Pro" title="Premiere Pro" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/after-effects.webp" width="48" height="48" alt="After Effects" title="After Effects" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/audition.webp" width="48" height="48" alt="Audition" title="Audition" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/media-encoder.webp" width="48" height="48" alt="Media Encoder" title="Media Encoder" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/obs-studio.webp" width="48" height="48" alt="OBS Studio" title="OBS Studio" />&nbsp;
 </p>
 
 <p align="center">Premiere Pro &#183; After Effects &#183; Audition &#183; Media Encoder &#183; OBS Studio</p>
@@ -201,12 +193,12 @@
 <h3 align="center">&#129482; 3D &amp; Game Development</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/blender.png" width="48" height="48" alt="Blender" title="Blender" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/cinema-4d.png" width="48" height="48" alt="Cinema 4D" title="Cinema 4D" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/sketchup.png" width="48" height="48" alt="SketchUp" title="SketchUp" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vray.png" width="48" height="48" alt="V-Ray for SketchUp" title="V-Ray for SketchUp" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/unity-hub.png" width="48" height="48" alt="Unity Hub" title="Unity Hub" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/roblox-studio.png" width="48" height="48" alt="Roblox Studio" title="Roblox Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/blender.webp" width="48" height="48" alt="Blender" title="Blender" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/cinema-4d.webp" width="48" height="48" alt="Cinema 4D" title="Cinema 4D" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/sketchup.webp" width="48" height="48" alt="SketchUp" title="SketchUp" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vray.webp" width="48" height="48" alt="V-Ray for SketchUp" title="V-Ray for SketchUp" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/unity-hub.webp" width="48" height="48" alt="Unity Hub" title="Unity Hub" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/roblox-studio.webp" width="48" height="48" alt="Roblox Studio" title="Roblox Studio" />&nbsp;
 </p>
 
 <p align="center">Blender &#183; Cinema 4D &#183; SketchUp &#183; V-Ray for SketchUp &#183; Unity Hub &#183; Roblox Studio</p>
@@ -214,10 +206,10 @@
 <h3 align="center">&#127917; VTuber &amp; Virtual Production</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vtube-studio.png" width="48" height="48" alt="VTube Studio" title="VTube Studio" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vroid-studio.png" width="48" height="48" alt="VRoid Studio" title="VRoid Studio" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vseeface.png" width="48" height="48" alt="VSeeFace" title="VSeeFace" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/prprlive.png" width="48" height="48" alt="PrprLive" title="PrprLive" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vtube-studio.webp" width="48" height="48" alt="VTube Studio" title="VTube Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vroid-studio.webp" width="48" height="48" alt="VRoid Studio" title="VRoid Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/vseeface.webp" width="48" height="48" alt="VSeeFace" title="VSeeFace" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/prprlive.webp" width="48" height="48" alt="PrprLive" title="PrprLive" />&nbsp;
 </p>
 
 <p align="center">VTube Studio &#183; VRoid Studio &#183; VSeeFace &#183; PrprLive</p>
@@ -225,11 +217,11 @@
 <h3 align="center">&#129302; AI &amp; Automation</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/codex.png" width="48" height="48" alt="Codex" title="Codex" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/claude.png" width="48" height="48" alt="Claude" title="Claude" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/gemini.png" width="48" height="48" alt="Gemini" title="Gemini" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/ollama.png" width="48" height="48" alt="Ollama" title="Ollama" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/unsloth.png" width="48" height="48" alt="Unsloth Studio" title="Unsloth Studio" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/codex.webp" width="48" height="48" alt="Codex" title="Codex" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/claude.webp" width="48" height="48" alt="Claude" title="Claude" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/gemini.webp" width="48" height="48" alt="Gemini" title="Gemini" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/ollama.webp" width="48" height="48" alt="Ollama" title="Ollama" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/unsloth.webp" width="48" height="48" alt="Unsloth Studio" title="Unsloth Studio" />&nbsp;
 </p>
 
 <p align="center">Codex &#183; Claude &#183; Gemini &#183; Ollama &#183; Unsloth Studio</p>
@@ -237,11 +229,11 @@
 <h3 align="center">&#128221; Documents &amp; Productivity</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/word.png" width="48" height="48" alt="Word" title="Word" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/excel.png" width="48" height="48" alt="Excel" title="Excel" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/powerpoint.png" width="48" height="48" alt="PowerPoint" title="PowerPoint" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/onenote.png" width="48" height="48" alt="OneNote" title="OneNote" />&nbsp;
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/obsidian.png" width="48" height="48" alt="Obsidian" title="Obsidian" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/word.webp" width="48" height="48" alt="Word" title="Word" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/excel.webp" width="48" height="48" alt="Excel" title="Excel" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/powerpoint.webp" width="48" height="48" alt="PowerPoint" title="PowerPoint" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/onenote.webp" width="48" height="48" alt="OneNote" title="OneNote" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/obsidian.webp" width="48" height="48" alt="Obsidian" title="Obsidian" />&nbsp;
 </p>
 
 <p align="center">Word &#183; Excel &#183; PowerPoint &#183; OneNote &#183; Obsidian</p>
@@ -249,7 +241,7 @@
 <h3 align="center">&#128300; Electronics &amp; Simulation</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/micro-cap.png" width="48" height="48" alt="Micro-Cap" title="Micro-Cap" />&nbsp;
+  <img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/main/assets/software/micro-cap.webp" width="48" height="48" alt="Micro-Cap" title="Micro-Cap" />&nbsp;
 </p>
 
 <p align="center">Micro-Cap</p>
@@ -285,7 +277,7 @@
   </tr>
   <tr>
     <td align="center"><strong>Backend</strong></td>
-    <td align="center">Bun &#183; ElysiaJS &#183; Node.js &#183; REST APIs &#183; WebSocket &#183; SSE</td>
+    <td align="center">Rust &#183; Bun &#183; ElysiaJS &#183; Node.js &#183; REST APIs &#183; WebSocket &#183; SSE</td>
   </tr>
   <tr>
     <td align="center"><strong>Data &amp; storage</strong></td>
