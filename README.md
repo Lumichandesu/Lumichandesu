@@ -126,6 +126,42 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/dd32361e3fa001ac8d5732af7bd5699bc42dcae8/assets/profile/divider.svg" width="100%" alt="" /></p>
 
+<h2 align="center">Open Source Contributions</h2>
+
+<p align="center">Fixes and code reviews in projects maintained by other people.</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <h3 align="center">🍮 Caramel Webplayer</h3>
+      <p align="center"><img src="https://img.shields.io/badge/Merged-PR_%2310-C8E6D8?style=for-the-badge&amp;labelColor=231F20" alt="Merged PR #10" /></p>
+      <p align="center">Configurable thresholds for resuming a playlist where the viewer left off.</p>
+      <p align="center"><code>TypeScript</code> <code>Video.js</code></p>
+      <p align="center"><a href="https://github.com/esershnr/caramel-webplayer/pull/10"><strong>See the change →</strong></a></p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3 align="center">🩺 Claude Sandbox Doctor</h3>
+      <p align="center"><img src="https://img.shields.io/badge/Merged-PR_%232-C8E6D8?style=for-the-badge&amp;labelColor=231F20" alt="Merged PR #2" /></p>
+      <p align="center">A warning about allowed domains in local sandbox settings.</p>
+      <p align="center"><code>JavaScript</code> <code>Security</code></p>
+      <p align="center"><a href="https://github.com/nrzz/claude-sandbox-doctor/pull/2"><strong>See the change →</strong></a></p>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <h3 align="center">🌊 Ailaan</h3>
+      <p align="center"><img src="https://img.shields.io/badge/Merged-PR_%2342-C8E6D8?style=for-the-badge&amp;labelColor=231F20" alt="Merged PR #42" /></p>
+      <p align="center">Flood alerts in Roman Pashto kept to plain ASCII characters.</p>
+      <p align="center"><code>JavaScript</code> <code>Localization</code></p>
+      <p align="center"><a href="https://github.com/juwwad/ailaan/pull/42"><strong>See the change →</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><strong>In review:</strong> <a href="https://github.com/ai-dynamo/snapshot/pull/599">Snapshot #599</a> · <a href="https://github.com/version-fox/vfox/pull/1146">vfox #1146</a> · <a href="https://github.com/glanceapp/glance/pull/1190">Glance #1190</a> · <a href="https://github.com/glanceapp/glance/pull/1191">Glance #1191</a></p>
+
+<p align="center"><strong>Code reviews:</strong> <a href="https://github.com/porsager/postgres/pull/1412#pullrequestreview-6490540338">Postgres.js #1412</a> · <a href="https://github.com/TwiN/gatus/pull/1998#pullrequestreview-6490540542">Gatus #1998</a> · <a href="https://github.com/AlexxIT/go2rtc/pull/2912#pullrequestreview-6490540779">go2rtc #2912</a></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/dd32361e3fa001ac8d5732af7bd5699bc42dcae8/assets/profile/divider.svg" width="100%" alt="" /></p>
+
 <h2 align="center">About Me</h2>
 
 <p align="center">I&#39;m <strong>Lumi (Lumichandesu)</strong>, based in <strong>Bangkok, Thailand</strong>. I enjoy understanding how an entire system works, from the network packet to the application layer.</p>
