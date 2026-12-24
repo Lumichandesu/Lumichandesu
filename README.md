@@ -156,9 +156,9 @@
   </tr>
 </table>
 
-<p align="center"><strong>In review:</strong> <a href="https://github.com/ai-dynamo/snapshot/pull/599">Snapshot #599</a> · <a href="https://github.com/version-fox/vfox/pull/1146">vfox #1146</a> · <a href="https://github.com/glanceapp/glance/pull/1190">Glance #1190</a> · <a href="https://github.com/glanceapp/glance/pull/1191">Glance #1191</a></p>
+<p align="center"><strong>In review:</strong> <a href="https://github.com/ai-dynamo/snapshot/pull/599">Snapshot #599</a> · <a href="https://github.com/version-fox/vfox/pull/1146">vfox #1146</a> · <a href="https://github.com/glanceapp/glance/pull/1190">Glance #1190</a> · <a href="https://github.com/glanceapp/glance/pull/1191">Glance #1191</a> · <a href="https://github.com/mqttjs/MQTT.js/pull/2175">MQTT.js #2175</a> · <a href="https://github.com/tokio-rs/toasty/pull/1394">Toasty #1394</a> · <a href="https://github.com/neilotoole/sq/pull/2238">sq #2238</a> · <a href="https://github.com/weizhenye/ASS/pull/82">ASS #82</a></p>
 
-<p align="center"><strong>Code reviews:</strong> <a href="https://github.com/porsager/postgres/pull/1412#pullrequestreview-6490540338">Postgres.js #1412</a> · <a href="https://github.com/TwiN/gatus/pull/1998#pullrequestreview-6490540542">Gatus #1998</a> · <a href="https://github.com/AlexxIT/go2rtc/pull/2912#pullrequestreview-6490540779">go2rtc #2912</a></p>
+<p align="center"><strong>Code reviews:</strong> <a href="https://github.com/porsager/postgres/pull/1412#pullrequestreview-6490540338">Postgres.js #1412</a> · <a href="https://github.com/TwiN/gatus/pull/1998#pullrequestreview-6490540542">Gatus #1998</a> · <a href="https://github.com/AlexxIT/go2rtc/pull/2912#pullrequestreview-6490540779">go2rtc #2912</a> · <a href="https://github.com/binwiederhier/ntfy/pull/2354#pullrequestreview-6490677436">ntfy #2354</a> · <a href="https://github.com/gin-gonic/gin/pull/4965#pullrequestreview-6492922005">Gin #4965</a> · <a href="https://github.com/gin-gonic/gin/pull/4979#pullrequestreview-6492922382">Gin #4979</a></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Lumichandesu/Lumichandesu/dd32361e3fa001ac8d5732af7bd5699bc42dcae8/assets/profile/divider.svg" width="100%" alt="" /></p>
 
